@@ -1,0 +1,5 @@
+numpy==2.2.4
+scikit-learn==1.7.1
+torch==2.8.0
+tensorflow==2.22.0
+keras==3.16.0
